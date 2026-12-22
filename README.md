@@ -4,7 +4,7 @@
 
 ### Software engineering · Safety Engineering and Analytics at IIT Kharagpur
 
-**[Explore 17 interactive projects](https://prashant-ambati.github.io/Prashant-ambati/)**
+**[Explore 20 interactive projects](https://prashant-ambati.github.io/Prashant-ambati/)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/prashant-ambati-a9b030229)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?style=flat&logo=google-chrome)](https://prashantambati.space)
@@ -19,6 +19,9 @@ I build software for testing models and exploring data. These demos run in the b
 
 | Project | Try it | Code |
 | --- | --- | --- |
+| [Barrier Scope](https://prashant-ambati.github.io/barrier-scope/) | How much risk does a shared failure hide when a tank’s automatic trip and operator alarm rely on the same utility? | [Repository](https://github.com/Prashant-ambati/barrier-scope) |
+| [Signal Shift](https://prashant-ambati.github.io/signal-shift/) | Does highlighting a target pattern improve response time without increasing errors? Run a paired experiment in your browser. | [Repository](https://github.com/Prashant-ambati/signal-shift) |
+| [Mine Change](https://prashant-ambati.github.io/mine-change/) | When did the frequency of major coal-mine explosions change, and did that knowledge improve prediction? | [Repository](https://github.com/Prashant-ambati/mine-change) |
 | [CropX](https://prashant-ambati.github.io/CropX/) | Change soil and climate inputs to rank 27 crop labels with the trained CropX network. | [Repository](https://github.com/Prashant-ambati/CropX) |
 | [Lattice Lab](https://prashant-ambati.github.io/lattice-lab/) | Compare American put prices from two numerical solvers and measure hedge execution costs. | [Repository](https://github.com/Prashant-ambati/lattice-lab) |
 | [Traffic signal lab](https://prashant-ambati.github.io/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning/) | Train a small Q-learning controller and compare it with a timed signal under identical traffic. | [Repository](https://github.com/Prashant-ambati/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning) |
