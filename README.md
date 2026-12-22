@@ -2,7 +2,9 @@
   
 # 👋 Hi, I'm Prashant Ambati
 
-### � Software Development Engineer | Full-Stack Developer | AI/ML Enthusiast
+### Software engineering · Safety Engineering and Analytics at IIT Kharagpur
+
+**[Explore 17 interactive projects](https://prashant-ambati.github.io/Prashant-ambati/)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/prashant-ambati-a9b030229)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?style=flat&logo=google-chrome)](https://prashantambati.space)
@@ -11,92 +13,18 @@
 
 ---
 
-## 🎯 About Me
+## Selected work
 
-Software engineer with a passion for building **scalable, production-ready applications** and solving complex problems. I specialize in **full-stack development**, **API design**, and **integrating AI/ML solutions** into real-world products. From backend systems to mobile apps, I love turning ideas into robust software.
+I build software for testing models and exploring data. These demos run in the browser and include the assumptions behind each experiment.
 
-```python
-class PrashantAmbati:
-    def __init__(self):
-        self.role = "Software Development Engineer"
-        self.expertise = [
-            "Full-Stack Development (Frontend + Backend)",
-            "RESTful API Design & Microservices",
-            "System Design & Architecture",
-            "AI/ML Integration & Deployment",
-            "Mobile Development (iOS)"
-        ]
-        self.languages = ["Python", "TypeScript", "JavaScript", "Swift"]
-        self.currently_building = "Scalable AI-powered applications"
-    
-    def say_hi(self):
-        print("Thanks for dropping by! Let's build something amazing together.")
-
-me = PrashantAmbati()
-me.say_hi()
-```
-
----
-
-## � Featurred Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### � [TransacriptoCast](https://github.com/Prashant-ambati/transcriptocast)
-**AI-Powered API Service**
-- Audio transcription pipeline
-- Multi-language translation
-- Text summarization engine
-- Deployed on Hugging Face Spaces
-
-**Tech:** `Python` `FastAPI` `mBART` `REST API`
-
-</td>
-<td width="50%">
-
-### 🌾 [CropX](https://github.com/Prashant-ambati/CropX)
-**Full-Stack ML Application**
-- Deep learning recommendation system
-- RESTful API backend
-- Interactive Streamlit dashboard
-- Three-branch neural network
-
-**Tech:** `Python` `TensorFlow` `Flask` `Streamlit`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### � [TrLaffic Signal Control System](https://github.com/Prashant-ambati/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning)
-**Reinforcement Learning Application**
-- Deep Q-Learning algorithm
-- Real-time optimization engine
-- Simulation environment
-- Performance metrics dashboard
-
-**Tech:** `Python` `RL` `NumPy` `Matplotlib`
-
-</td>
-<td width="50%">
-
-### 🤟 [Sign Language Translator](https://github.com/Prashant-ambati/Real-Time-Sign-Language-Translator)
-**Real-Time Web Application**
-- Computer vision integration
-- WebRTC for video processing
-- Gesture recognition ML model
-- Responsive web interface
-
-**Tech:** `JavaScript` `TensorFlow.js` `WebRTC` `HTML/CSS`
-
-</td>
-</tr>
-</table>
-
----
+| Project | Try it | Code |
+| --- | --- | --- |
+| [CropX](https://prashant-ambati.github.io/CropX/) | Change soil and climate inputs to rank 27 crop labels with the trained CropX network. | [Repository](https://github.com/Prashant-ambati/CropX) |
+| [Lattice Lab](https://prashant-ambati.github.io/lattice-lab/) | Compare American put prices from two numerical solvers and measure hedge execution costs. | [Repository](https://github.com/Prashant-ambati/lattice-lab) |
+| [Traffic signal lab](https://prashant-ambati.github.io/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning/) | Train a small Q-learning controller and compare it with a timed signal under identical traffic. | [Repository](https://github.com/Prashant-ambati/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning) |
+| [Tail Atlas](https://prashant-ambati.github.io/tail-atlas/) | Simulate drawdown risk and inspect extreme costs of selling into an order book. | [Repository](https://github.com/Prashant-ambati/tail-atlas) |
+| [Federated digit lab](https://prashant-ambati.github.io/Federated-Learning-for-Privacy-Preserving-Image-Classification/lab/) | Train a shared classifier across three clients and see what happens when one drops offline. | [Repository](https://github.com/Prashant-ambati/Federated-Learning-for-Privacy-Preserving-Image-Classification) |
+| [Night vision lab](https://prashant-ambati.github.io/NIGHTTIME-VISION-SENSOR-ATTENUATION/) | Compare contrast loss and sensor noise as illumination falls and haze increases. | [Repository](https://github.com/Prashant-ambati/NIGHTTIME-VISION-SENSOR-ATTENUATION) |
 
 ## 💻 Tech Stack & Skills
 
@@ -145,7 +73,7 @@ me.say_hi()
 
 
 
-## � Core Ccompetencies
+## Core competencies
 
 - 💻 **Full-Stack Development**: Building end-to-end web applications with modern frameworks
 - � **Backaend Engineering**: RESTful APIs, microservices, database design & optimization
@@ -173,7 +101,7 @@ me.say_hi()
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prashant-ambati)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prashant-ambati-a9b030229)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://prashantambati.space)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prashantambati26@gmail.com)
 
