@@ -1,500 +1,451 @@
 <!doctype html>
 <html lang="en">
-  <meta charset="utf-8" /><meta
-    name="viewport"
-    content="width=device-width,initial-scale=1"
-  /><title>Prashant Ambati · Project index</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-    body {
-      background: #101a24;
-      color: #f5f8fb;
-      font: 16px/1.55 system-ui;
-      margin: auto;
-      padding: 36px 6vw 90px;
-      max-width: 1380px;
-    }
-    header,
-    footer,
-    nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    header,
-    small,
-    footer {
-      font: 13px/1.6 monospace;
-      color: #a1e5ca;
-    }
-    header {
-      border-bottom: 1px solid #435260;
-      padding-bottom: 22px;
-    }
-    h1 {
-      font-size: clamp(44px, 7vw, 88px);
-      line-height: 1;
-      letter-spacing: -0.06em;
-      margin: 60px 0 18px;
-    }
-    p {
-      color: #bfceda;
-      max-width: 66ch;
-      margin: 0 0 28px;
-    }
-    a {
-      color: inherit;
-      text-underline-offset: 4px;
-    }
-    nav {
-      justify-content: start;
-    }
-    button {
-      font: inherit;
-      border-radius: 40px;
-      border: 1px solid #576978;
-      color: #dfebf3;
-      padding: 8px 15px;
-      cursor: pointer;
-      background: none;
-    }
-    button[aria-pressed='true'] {
-      color: #10232a;
-      background: #a1e5ca;
-    }
-    main {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-      gap: 16px;
-      margin: 30px 0;
-    }
-    article {
-      background: #192938;
-      border-radius: 19px;
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      border: 1px solid #2f4356;
-    }
-    article:hover {
-      border-color: #9bd9c5;
-    }
-    article[hidden] {
-      display: none;
-    }
-    article p {
-      flex: 1;
-      font-size: 15px;
-    }
-    h2 {
-      margin: 18px 0 10px;
-      letter-spacing: -0.04em;
-      font-size: 26px;
-    }
-    h2 a {
-      text-decoration: none;
-    }
-    footer a:first-child {
-      background: #c7f4df;
-      color: #10232a;
-      padding: 9px 15px;
-      text-decoration: none;
-      border-radius: 8px;
-      font: bold 14px system-ui;
-    }
-  </style>
-  <header>
-    PA / ENGINEERING PROJECTS
-    <a href="https://github.com/Prashant-ambati">GitHub ↗</a>
-  </header>
-  <h1>Prashant Ambati</h1>
-  <p>Safety Engineering and Analytics · IIT Kharagpur</p>
-  <p>
-    Explore 20 interactive studies and tools. Start with a pricing experiment,
-    train a classifier or try an inventory workflow. All demos open without a
-    login.
-  </p>
-  <nav>
-    <button aria-pressed="true">All</button
-    ><button aria-pressed="false">Safety engineering</button
-    ><button aria-pressed="false">Quant research</button
-    ><button aria-pressed="false">Machine learning</button
-    ><button aria-pressed="false">Data & systems</button
-    ><button aria-pressed="false">Mobile companions</button>
-  </nav>
-  <main>
-    <article data-group="Safety engineering">
-      <small>SE61201 · Process Safety Engineering</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/barrier-scope/"
-          >Barrier Scope</a
-        >
-      </h2>
-      <p>
-        How much risk does a shared failure hide when a tank’s automatic trip
-        and operator alarm rely on the same utility?
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/barrier-scope/">Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/barrier-scope">Source</a>
-      </footer>
-    </article>
-    <article data-group="Safety engineering">
-      <small>IM61003 · Human Factors Engineering</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/signal-shift/"
-          >Signal Shift</a
-        >
-      </h2>
-      <p>
-        Does highlighting a target pattern improve response time without
-        increasing errors? Run a paired experiment in your browser.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/signal-shift/">Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/signal-shift">Source</a>
-      </footer>
-    </article>
-    <article data-group="Safety engineering">
-      <small
-        >SE61202 · Occupational Safety Engineering / IM61212 · Safety and Risk
-        Analytics</small
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Prashant Ambati / Selected work</title>
+    <link rel="stylesheet" href="work.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#top">PA</a
+      ><a class="name" href="#top"
+        >Prashant Ambati<br /><span>IIT Kharagpur</span></a
       >
-      <h2>
-        <a href="https://prashant-ambati.github.io/mine-change/">Mine Change</a>
-      </h2>
-      <p>
-        When did the frequency of major coal-mine explosions change, and did
-        that knowledge improve prediction?
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/mine-change/">Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/mine-change">Source</a>
-      </footer>
-    </article>
-    <article data-group="Quant research">
-      <small>QUANTITATIVE RESEARCH</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/lattice-lab/">Lattice Lab</a>
-      </h2>
-      <p>
-        Compare American put prices from two numerical solvers and measure hedge
-        execution costs.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/lattice-lab/">Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/lattice-lab">Source</a>
-      </footer>
-    </article>
-    <article data-group="Quant research">
-      <small>QUANTITATIVE RESEARCH</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/trend-ledger/"
-          >Trend Ledger</a
+      <a href="#selected">Selected work</a
+      ><a href="#archive">All projects (20)</a
+      ><a href="https://github.com/Prashant-ambati">GitHub ↗</a
+      ><button id="pause">Pause motion</button>
+    </header>
+    <div id="top" class="intro">
+      <span>Software engineering / Quantitative finance / Safety analytics</span
+      ><b></b><span>Project index &nbsp; 01—20</span>
+    </div>
+    <section id="selected">
+      <div id="stage">
+        <div id="letters" aria-hidden="true"></div>
+        <a id="cover"
+          ><img id="screen" alt="" /><span>Open workspace ↗</span></a
         >
-      </h2>
-      <p>
-        Replay a walk-forward test and compare trading costs at three execution
-        delays.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/trend-ledger/">Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/trend-ledger">Source</a>
-      </footer>
-    </article>
-    <article data-group="Quant research">
-      <small>QUANTITATIVE RESEARCH</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/tail-atlas/">Tail Atlas</a>
-      </h2>
-      <p>
-        Simulate drawdown risk and inspect extreme costs of selling into an
-        order book.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/tail-atlas/">Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/tail-atlas">Source</a>
-      </footer>
-    </article>
-    <article data-group="Machine learning">
-      <small>NEURAL INFERENCE</small>
-      <h2><a href="https://prashant-ambati.github.io/CropX/">CropX</a></h2>
-      <p>
-        Change soil and climate inputs to rank 27 crop labels with the trained
-        CropX network.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/CropX/">Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/CropX">Source</a>
-      </footer>
-    </article>
-    <article data-group="Machine learning">
-      <small>REINFORCEMENT LEARNING</small>
-      <h2>
-        <a
-          href="https://prashant-ambati.github.io/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning/"
-          >Traffic signal lab</a
-        >
-      </h2>
-      <p>
-        Train a small Q-learning controller and compare it with a timed signal
-        under identical traffic.
-      </p>
-      <footer>
-        <a
-          href="https://prashant-ambati.github.io/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning/"
-          >Try demo ↗</a
-        ><a
-          href="https://github.com/Prashant-ambati/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning"
-          >Source</a
-        >
-      </footer>
-    </article>
-    <article data-group="Machine learning">
-      <small>DISTRIBUTED ML</small>
-      <h2>
-        <a
-          href="https://prashant-ambati.github.io/Federated-Learning-for-Privacy-Preserving-Image-Classification/lab/"
-          >Federated digit lab</a
-        >
-      </h2>
-      <p>
-        Train a shared classifier across three clients and see what happens when
-        one drops offline.
-      </p>
-      <footer>
-        <a
-          href="https://prashant-ambati.github.io/Federated-Learning-for-Privacy-Preserving-Image-Classification/lab/"
-          >Try demo ↗</a
-        ><a
-          href="https://github.com/Prashant-ambati/Federated-Learning-for-Privacy-Preserving-Image-Classification"
-          >Source</a
-        >
-      </footer>
-    </article>
-    <article data-group="Machine learning">
-      <small>COMPUTER VISION</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/alexnet-CNN/"
-          >AlexNet image lab</a
-        >
-      </h2>
-      <p>
-        Choose a local image to run the simplified CIFAR-10 classifier directly
-        in your browser.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/alexnet-CNN/">Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/alexnet-CNN">Source</a>
-      </footer>
-    </article>
-    <article data-group="Machine learning">
-      <small>GENERATIVE ML</small>
-      <h2>
-        <a
-          href="https://prashant-ambati.github.io/Generative-Adversarial-Networks-for-Synthetic-Medical-Data/"
-          >Synthetic data audit</a
-        >
-      </h2>
-      <p>
-        Fit a tiny adversarial generator to an illustrative age distribution.
-        Inspect its coverage and failure modes.
-      </p>
-      <footer>
-        <a
-          href="https://prashant-ambati.github.io/Generative-Adversarial-Networks-for-Synthetic-Medical-Data/"
-          >Try demo ↗</a
-        ><a
-          href="https://github.com/Prashant-ambati/Generative-Adversarial-Networks-for-Synthetic-Medical-Data"
-          >Source</a
-        >
-      </footer>
-    </article>
-    <article data-group="Machine learning">
-      <small>MULTIMODAL AI</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/llava-implementation/"
-          >Vision token lab</a
-        >
-      </h2>
-      <p>
-        Explore how image resolution and patch size affect the context budget of
-        a vision-language model.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/llava-implementation/"
-          >Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/llava-implementation"
-          >Source</a
-        >
-      </footer>
-    </article>
-    <article data-group="Machine learning">
-      <small>COMPUTER VISION</small>
-      <h2>
-        <a
-          href="https://prashant-ambati.github.io/Real-Time-Sign-Language-Translator/"
-          >Gesture explorer</a
-        >
-      </h2>
-      <p>
-        Change the hand pose and inspect the label produced by the project’s
-        rule-based classifier.
-      </p>
-      <footer>
-        <a
-          href="https://prashant-ambati.github.io/Real-Time-Sign-Language-Translator/"
-          >Try demo ↗</a
-        ><a
-          href="https://github.com/Prashant-ambati/Real-Time-Sign-Language-Translator"
-          >Source</a
-        >
-      </footer>
-    </article>
-    <article data-group="Data & systems">
-      <small>OPTICAL SIMULATION</small>
-      <h2>
-        <a
-          href="https://prashant-ambati.github.io/NIGHTTIME-VISION-SENSOR-ATTENUATION/"
-          >Night vision lab</a
-        >
-      </h2>
-      <p>
-        Compare contrast loss and sensor noise as illumination falls and haze
-        increases.
-      </p>
-      <footer>
-        <a
-          href="https://prashant-ambati.github.io/NIGHTTIME-VISION-SENSOR-ATTENUATION/"
-          >Try demo ↗</a
-        ><a
-          href="https://github.com/Prashant-ambati/NIGHTTIME-VISION-SENSOR-ATTENUATION"
-          >Source</a
-        >
-      </footer>
-    </article>
-    <article data-group="Data & systems">
-      <small>DATA ANALYSIS</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/covid-economic-analysis/"
-          >Economic time series</a
-        >
-      </h2>
-      <p>
-        Compare monthly economic indicators, smooth volatility and inspect the
-        separate global case series.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/covid-economic-analysis/"
-          >Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/covid-economic-analysis"
-          >Source</a
-        >
-      </footer>
-    </article>
-    <article data-group="Data & systems">
-      <small>SPORTS ANALYTICS</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/Sports-Betting-Platform/"
-          >Match pricing</a
-        >
-      </h2>
-      <p>
-        Compare two fictional teams, remove the margin from decimal odds and
-        simulate outcomes with a Poisson model.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/Sports-Betting-Platform/"
-          >Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/Sports-Betting-Platform"
-          >Source</a
-        >
-      </footer>
-    </article>
-    <article data-group="Data & systems">
-      <small>NATURAL LANGUAGE PROCESSING</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/stunning-octo-barnacle/"
-          >Sentence ranker</a
-        >
-      </h2>
-      <p>
-        Paste a paragraph to rank sentences by similarity and extract the most
-        connected ideas.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/stunning-octo-barnacle/"
-          >Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/stunning-octo-barnacle"
-          >Source</a
-        >
-      </footer>
-    </article>
-    <article data-group="Data & systems">
-      <small>SPEECH TOOLS</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/transcriptocast/"
-          >TranscriptoCast</a
-        >
-      </h2>
-      <p>
-        Turn an edited transcript into timed subtitles. Change the speaking rate
-        and download a WebVTT file.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/transcriptocast/"
-          >Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/transcriptocast">Source</a>
-      </footer>
-    </article>
-    <article data-group="Mobile companions">
-      <small>INVENTORY</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/Swiftstock/">SwiftStock</a>
-      </h2>
-      <p>
-        Find idle items, change your resale threshold and estimate what remains
-        after marketplace fees.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/Swiftstock/">Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/Swiftstock">Source</a>
-      </footer>
-    </article>
-    <article data-group="Mobile companions">
-      <small>IOS COMPANION</small>
-      <h2>
-        <a href="https://prashant-ambati.github.io/Neuropulse/">NeuroPulse</a>
-      </h2>
-      <p>
-        Build a focus schedule from short check-ins. Compare how different break
-        lengths fit a work session.
-      </p>
-      <footer>
-        <a href="https://prashant-ambati.github.io/Neuropulse/">Try demo ↗</a
-        ><a href="https://github.com/Prashant-ambati/Neuropulse">Source</a>
-      </footer>
-    </article>
-  </main>
-  <script>
-    document.querySelectorAll('button').forEach(
-      (b) =>
-        (b.onclick = () => {
-          document
-            .querySelectorAll('button')
-            .forEach((t) => t.setAttribute('aria-pressed', String(t === b)))
-          document
-            .querySelectorAll('article')
-            .forEach(
-              (a) =>
-                (a.hidden =
-                  b.textContent !== 'All' && a.dataset.group !== b.textContent),
-            )
-        }),
-    )
-  </script>
+        <div class="counter"><span id="number">01</span> / 03</div>
+        <div class="arrows">
+          <button id="prev" aria-label="Previous project">←</button
+          ><button id="next" aria-label="Next project">→</button>
+        </div>
+      </div>
+      <div class="summary">
+        <small id="category"></small>
+        <h1><a id="title"></a></h1>
+        <div>
+          <p id="description"></p>
+          <a id="enter">Open app ↗</a> &nbsp; <a id="paper">Research ↗</a>
+        </div>
+      </div>
+      <div class="selector">
+        <button data-id="0">01 / Lattice Lab</button
+        ><button data-id="1">02 / Trend Ledger</button
+        ><button data-id="2">03 / Tail Atlas</button>
+      </div>
+    </section>
+    <section id="archive">
+      <div class="intro">
+        <span>Prashant Ambati</span><b></b
+        ><span>Engineering studies &amp; applications</span>
+      </div>
+      <h2>All projects</h2>
+      <nav aria-label="Filter projects">
+        <button aria-pressed="true">All</button
+        ><button aria-pressed="false">Safety engineering</button
+        ><button aria-pressed="false">Quant research</button
+        ><button aria-pressed="false">Machine learning</button
+        ><button aria-pressed="false">Data & systems</button
+        ><button aria-pressed="false">Mobile companions</button>
+      </nav>
+      <main>
+        <article data-group="Safety engineering">
+          <small>SE61201 · Process Safety Engineering</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/barrier-scope/"
+              >Barrier Scope</a
+            >
+          </h2>
+          <p>
+            How much risk does a shared failure hide when a tank’s automatic
+            trip and operator alarm rely on the same utility?
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/barrier-scope/"
+              >Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/barrier-scope"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Safety engineering">
+          <small>IM61003 · Human Factors Engineering</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/signal-shift/"
+              >Signal Shift</a
+            >
+          </h2>
+          <p>
+            Does highlighting a target pattern improve response time without
+            increasing errors? Run a paired experiment in your browser.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/signal-shift/"
+              >Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/signal-shift"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Safety engineering">
+          <small
+            >SE61202 · Occupational Safety Engineering / IM61212 · Safety and
+            Risk Analytics</small
+          >
+          <h2>
+            <a href="https://prashant-ambati.github.io/mine-change/"
+              >Mine Change</a
+            >
+          </h2>
+          <p>
+            When did the frequency of major coal-mine explosions change, and did
+            that knowledge improve prediction?
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/mine-change/"
+              >Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/mine-change">Source</a>
+          </footer>
+        </article>
+        <article data-group="Quant research">
+          <small>QUANTITATIVE RESEARCH</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/lattice-lab/"
+              >Lattice Lab</a
+            >
+          </h2>
+          <p>
+            Build multi-leg options positions and compare the model, a price
+            shock and expiry.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/lattice-lab/"
+              >Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/lattice-lab">Source</a>
+          </footer>
+        </article>
+        <article data-group="Quant research">
+          <small>QUANTITATIVE RESEARCH</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/trend-ledger/"
+              >Trend Ledger</a
+            >
+          </h2>
+          <p>
+            Backtest monthly crossovers on your own CSV and audit every trade
+            and fee.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/trend-ledger/"
+              >Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/trend-ledger"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Quant research">
+          <small>QUANTITATIVE RESEARCH</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/tail-atlas/"
+              >Tail Atlas</a
+            >
+          </h2>
+          <p>
+            Stress an allocation with 10,000 paths and review historical
+            peak-to-trough losses.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/tail-atlas/">Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/tail-atlas">Source</a>
+          </footer>
+        </article>
+        <article data-group="Machine learning">
+          <small>NEURAL INFERENCE</small>
+          <h2><a href="https://prashant-ambati.github.io/CropX/">CropX</a></h2>
+          <p>
+            Change soil and climate inputs to rank 27 crop labels with the
+            trained CropX network.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/CropX/">Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/CropX">Source</a>
+          </footer>
+        </article>
+        <article data-group="Machine learning">
+          <small>REINFORCEMENT LEARNING</small>
+          <h2>
+            <a
+              href="https://prashant-ambati.github.io/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning/"
+              >Traffic signal lab</a
+            >
+          </h2>
+          <p>
+            Train a small Q-learning controller and compare it with a timed
+            signal under identical traffic.
+          </p>
+          <footer>
+            <a
+              href="https://prashant-ambati.github.io/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning/"
+              >Explore ↗</a
+            ><a
+              href="https://github.com/Prashant-ambati/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Machine learning">
+          <small>DISTRIBUTED ML</small>
+          <h2>
+            <a
+              href="https://prashant-ambati.github.io/Federated-Learning-for-Privacy-Preserving-Image-Classification/lab/"
+              >Federated digit lab</a
+            >
+          </h2>
+          <p>
+            Train a shared classifier across three clients and see what happens
+            when one drops offline.
+          </p>
+          <footer>
+            <a
+              href="https://prashant-ambati.github.io/Federated-Learning-for-Privacy-Preserving-Image-Classification/lab/"
+              >Explore ↗</a
+            ><a
+              href="https://github.com/Prashant-ambati/Federated-Learning-for-Privacy-Preserving-Image-Classification"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Machine learning">
+          <small>COMPUTER VISION</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/alexnet-CNN/"
+              >AlexNet image lab</a
+            >
+          </h2>
+          <p>
+            Choose a local image to run the simplified CIFAR-10 classifier
+            directly in your browser.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/alexnet-CNN/"
+              >Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/alexnet-CNN">Source</a>
+          </footer>
+        </article>
+        <article data-group="Machine learning">
+          <small>GENERATIVE ML</small>
+          <h2>
+            <a
+              href="https://prashant-ambati.github.io/Generative-Adversarial-Networks-for-Synthetic-Medical-Data/"
+              >Synthetic data audit</a
+            >
+          </h2>
+          <p>
+            Fit a tiny adversarial generator to an illustrative age
+            distribution. Inspect its coverage and failure modes.
+          </p>
+          <footer>
+            <a
+              href="https://prashant-ambati.github.io/Generative-Adversarial-Networks-for-Synthetic-Medical-Data/"
+              >Explore ↗</a
+            ><a
+              href="https://github.com/Prashant-ambati/Generative-Adversarial-Networks-for-Synthetic-Medical-Data"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Machine learning">
+          <small>MULTIMODAL AI</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/llava-implementation/"
+              >Vision token lab</a
+            >
+          </h2>
+          <p>
+            Explore how image resolution and patch size affect the context
+            budget of a vision-language model.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/llava-implementation/"
+              >Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/llava-implementation"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Machine learning">
+          <small>COMPUTER VISION</small>
+          <h2>
+            <a
+              href="https://prashant-ambati.github.io/Real-Time-Sign-Language-Translator/"
+              >Gesture explorer</a
+            >
+          </h2>
+          <p>
+            Change the hand pose and inspect the label produced by the project’s
+            rule-based classifier.
+          </p>
+          <footer>
+            <a
+              href="https://prashant-ambati.github.io/Real-Time-Sign-Language-Translator/"
+              >Explore ↗</a
+            ><a
+              href="https://github.com/Prashant-ambati/Real-Time-Sign-Language-Translator"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Data & systems">
+          <small>OPTICAL SIMULATION</small>
+          <h2>
+            <a
+              href="https://prashant-ambati.github.io/NIGHTTIME-VISION-SENSOR-ATTENUATION/"
+              >Night vision lab</a
+            >
+          </h2>
+          <p>
+            Compare contrast loss and sensor noise as illumination falls and
+            haze increases.
+          </p>
+          <footer>
+            <a
+              href="https://prashant-ambati.github.io/NIGHTTIME-VISION-SENSOR-ATTENUATION/"
+              >Explore ↗</a
+            ><a
+              href="https://github.com/Prashant-ambati/NIGHTTIME-VISION-SENSOR-ATTENUATION"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Data & systems">
+          <small>DATA ANALYSIS</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/covid-economic-analysis/"
+              >Economic time series</a
+            >
+          </h2>
+          <p>
+            Compare monthly economic indicators, smooth volatility and inspect
+            the separate global case series.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/covid-economic-analysis/"
+              >Explore ↗</a
+            ><a
+              href="https://github.com/Prashant-ambati/covid-economic-analysis"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Data & systems">
+          <small>SPORTS ANALYTICS</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/Sports-Betting-Platform/"
+              >Match pricing</a
+            >
+          </h2>
+          <p>
+            Compare two fictional teams, remove the margin from decimal odds and
+            simulate outcomes with a Poisson model.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/Sports-Betting-Platform/"
+              >Explore ↗</a
+            ><a
+              href="https://github.com/Prashant-ambati/Sports-Betting-Platform"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Data & systems">
+          <small>NATURAL LANGUAGE PROCESSING</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/stunning-octo-barnacle/"
+              >Sentence ranker</a
+            >
+          </h2>
+          <p>
+            Paste a paragraph to rank sentences by similarity and extract the
+            most connected ideas.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/stunning-octo-barnacle/"
+              >Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/stunning-octo-barnacle"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Data & systems">
+          <small>SPEECH TOOLS</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/transcriptocast/"
+              >TranscriptoCast</a
+            >
+          </h2>
+          <p>
+            Turn an edited transcript into timed subtitles. Change the speaking
+            rate and download a WebVTT file.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/transcriptocast/"
+              >Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/transcriptocast"
+              >Source</a
+            >
+          </footer>
+        </article>
+        <article data-group="Mobile companions">
+          <small>INVENTORY</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/Swiftstock/"
+              >SwiftStock</a
+            >
+          </h2>
+          <p>
+            Find idle items, change your resale threshold and estimate what
+            remains after marketplace fees.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/Swiftstock/">Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/Swiftstock">Source</a>
+          </footer>
+        </article>
+        <article data-group="Mobile companions">
+          <small>IOS COMPANION</small>
+          <h2>
+            <a href="https://prashant-ambati.github.io/Neuropulse/"
+              >NeuroPulse</a
+            >
+          </h2>
+          <p>
+            Build a focus schedule from short check-ins. Compare how different
+            break lengths fit a work session.
+          </p>
+          <footer>
+            <a href="https://prashant-ambati.github.io/Neuropulse/">Explore ↗</a
+            ><a href="https://github.com/Prashant-ambati/Neuropulse">Source</a>
+          </footer>
+        </article>
+      </main>
+    </section>
+    <div id="end">
+      <a href="#top">↑ Back to top</a
+      ><a href="mailto:prashantambati26@gmail.com">Get in touch ↗</a>
+    </div>
+    <script type="module" src="work.mjs"></script>
+  </body>
 </html>
