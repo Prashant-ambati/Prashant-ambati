@@ -41,6 +41,7 @@ function pick(i) {
   $('#title').textContent = name
   $('#description').textContent = desc
   $('#title').href = $('#cover').href = $('#enter').href = href
+  $('#case').href = href + 'showcase/'
   $('#paper').href = href + 'research.html'
   $('#screen').src = id + '.png'
   $('#screen').alt = name + ' workspace'

@@ -1,0 +1,222 @@
+[
+  {
+    "title": "Lattice Lab",
+    "slug": "lattice-lab",
+    "category": "Options / Quantitative finance",
+    "description": "Build multi-leg European options positions and compare today’s model value, a volatility shock and the payoff at expiry.",
+    "showcase": "https://prashant-ambati.github.io/lattice-lab/showcase/",
+    "app": "https://prashant-ambati.github.io/lattice-lab/",
+    "source": "https://github.com/Prashant-ambati/lattice-lab",
+    "file": "lattice-lab.html",
+    "embed": "https://prashant-ambati.github.io/lattice-lab/showcase/#card"
+  },
+  {
+    "title": "Trend Ledger",
+    "slug": "trend-ledger",
+    "category": "Backtesting / Quantitative finance",
+    "description": "Test moving-average strategies on a monthly price history and audit the costs of each simulated trade.",
+    "showcase": "https://prashant-ambati.github.io/trend-ledger/showcase/",
+    "app": "https://prashant-ambati.github.io/trend-ledger/",
+    "source": "https://github.com/Prashant-ambati/trend-ledger",
+    "file": "trend-ledger.html",
+    "embed": "https://prashant-ambati.github.io/trend-ledger/showcase/#card"
+  },
+  {
+    "title": "Tail Atlas",
+    "slug": "tail-atlas",
+    "category": "Portfolio risk / Quantitative finance",
+    "description": "Measure the chance of a deep drawdown under different allocations with 10,000 simulated paths per sampling method.",
+    "showcase": "https://prashant-ambati.github.io/tail-atlas/showcase/",
+    "app": "https://prashant-ambati.github.io/tail-atlas/",
+    "source": "https://github.com/Prashant-ambati/tail-atlas",
+    "file": "tail-atlas.html",
+    "embed": "https://prashant-ambati.github.io/tail-atlas/showcase/#card"
+  },
+  {
+    "title": "Traffic signal lab",
+    "slug": "traffic-signal-lab",
+    "category": "Reinforcement learning",
+    "description": "Train a small Q-learning controller and compare it with a timed signal under identical traffic.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/traffic-signal-lab/",
+    "app": "https://prashant-ambati.github.io/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning/",
+    "source": "https://github.com/Prashant-ambati/Adaptive-Traffic-Signal-Control-using-Reinforcement-Learning",
+    "file": "traffic-signal-lab.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/traffic-signal-lab/#card"
+  },
+  {
+    "title": "AlexNet image lab",
+    "slug": "alexnet-image-lab",
+    "category": "Computer vision",
+    "description": "Choose a local image to run the simplified CIFAR-10 classifier directly in your browser.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/alexnet-image-lab/",
+    "app": "https://prashant-ambati.github.io/alexnet-CNN/",
+    "source": "https://github.com/Prashant-ambati/alexnet-CNN",
+    "file": "alexnet-image-lab.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/alexnet-image-lab/#card"
+  },
+  {
+    "title": "Economic time series",
+    "slug": "economic-time-series",
+    "category": "Data analysis",
+    "description": "Compare monthly economic indicators, smooth volatility and inspect the separate global case series.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/economic-time-series/",
+    "app": "https://prashant-ambati.github.io/covid-economic-analysis/",
+    "source": "https://github.com/Prashant-ambati/covid-economic-analysis",
+    "file": "economic-time-series.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/economic-time-series/#card"
+  },
+  {
+    "title": "CropX",
+    "slug": "cropx",
+    "category": "Neural inference",
+    "description": "Change soil and climate inputs to rank 27 crop labels with the trained CropX network.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/cropx/",
+    "app": "https://prashant-ambati.github.io/CropX/",
+    "source": "https://github.com/Prashant-ambati/CropX",
+    "file": "cropx.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/cropx/#card"
+  },
+  {
+    "title": "Federated digit lab",
+    "slug": "federated-digit-lab",
+    "category": "Distributed ML",
+    "description": "Train a shared classifier across three clients and see what happens when one drops offline.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/federated-digit-lab/",
+    "app": "https://prashant-ambati.github.io/Federated-Learning-for-Privacy-Preserving-Image-Classification/lab/",
+    "source": "https://github.com/Prashant-ambati/Federated-Learning-for-Privacy-Preserving-Image-Classification",
+    "file": "federated-digit-lab.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/federated-digit-lab/#card"
+  },
+  {
+    "title": "Synthetic data audit",
+    "slug": "synthetic-data-audit",
+    "category": "Generative ML",
+    "description": "Fit a tiny adversarial generator to an illustrative age distribution. Inspect its coverage and failure modes.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/synthetic-data-audit/",
+    "app": "https://prashant-ambati.github.io/Generative-Adversarial-Networks-for-Synthetic-Medical-Data/",
+    "source": "https://github.com/Prashant-ambati/Generative-Adversarial-Networks-for-Synthetic-Medical-Data",
+    "file": "synthetic-data-audit.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/synthetic-data-audit/#card"
+  },
+  {
+    "title": "Vision token lab",
+    "slug": "vision-token-lab",
+    "category": "Multimodal AI",
+    "description": "Explore how image resolution and patch size affect the context budget of a vision-language model.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/vision-token-lab/",
+    "app": "https://prashant-ambati.github.io/llava-implementation/",
+    "source": "https://github.com/Prashant-ambati/llava-implementation",
+    "file": "vision-token-lab.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/vision-token-lab/#card"
+  },
+  {
+    "title": "NeuroPulse",
+    "slug": "neuropulse",
+    "category": "iOS companion",
+    "description": "Build a focus schedule from short check-ins. Compare how different break lengths fit a work session.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/neuropulse/",
+    "app": "https://prashant-ambati.github.io/Neuropulse/",
+    "source": "https://github.com/Prashant-ambati/Neuropulse",
+    "file": "neuropulse.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/neuropulse/#card"
+  },
+  {
+    "title": "Night vision lab",
+    "slug": "night-vision-lab",
+    "category": "Optical simulation",
+    "description": "Compare contrast loss and sensor noise as illumination falls and haze increases.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/night-vision-lab/",
+    "app": "https://prashant-ambati.github.io/NIGHTTIME-VISION-SENSOR-ATTENUATION/",
+    "source": "https://github.com/Prashant-ambati/NIGHTTIME-VISION-SENSOR-ATTENUATION",
+    "file": "night-vision-lab.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/night-vision-lab/#card"
+  },
+  {
+    "title": "Gesture explorer",
+    "slug": "gesture-explorer",
+    "category": "Computer vision",
+    "description": "Change the hand pose and inspect the label produced by the project’s rule-based classifier.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/gesture-explorer/",
+    "app": "https://prashant-ambati.github.io/Real-Time-Sign-Language-Translator/",
+    "source": "https://github.com/Prashant-ambati/Real-Time-Sign-Language-Translator",
+    "file": "gesture-explorer.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/gesture-explorer/#card"
+  },
+  {
+    "title": "Match pricing",
+    "slug": "match-pricing",
+    "category": "Sports analytics",
+    "description": "Compare two fictional teams, remove the margin from decimal odds and simulate outcomes with a Poisson model.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/match-pricing/",
+    "app": "https://prashant-ambati.github.io/Sports-Betting-Platform/",
+    "source": "https://github.com/Prashant-ambati/Sports-Betting-Platform",
+    "file": "match-pricing.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/match-pricing/#card"
+  },
+  {
+    "title": "Sentence ranker",
+    "slug": "sentence-ranker",
+    "category": "Natural language processing",
+    "description": "Paste a paragraph to rank sentences by similarity and extract the most connected ideas.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/sentence-ranker/",
+    "app": "https://prashant-ambati.github.io/stunning-octo-barnacle/",
+    "source": "https://github.com/Prashant-ambati/stunning-octo-barnacle",
+    "file": "sentence-ranker.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/sentence-ranker/#card"
+  },
+  {
+    "title": "SwiftStock",
+    "slug": "swiftstock",
+    "category": "Inventory",
+    "description": "Find idle items, change your resale threshold and estimate what remains after marketplace fees.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/swiftstock/",
+    "app": "https://prashant-ambati.github.io/Swiftstock/",
+    "source": "https://github.com/Prashant-ambati/Swiftstock",
+    "file": "swiftstock.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/swiftstock/#card"
+  },
+  {
+    "title": "TranscriptoCast",
+    "slug": "transcriptocast",
+    "category": "Speech tools",
+    "description": "Turn an edited transcript into timed subtitles. Change the speaking rate and download a WebVTT file.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/transcriptocast/",
+    "app": "https://prashant-ambati.github.io/transcriptocast/",
+    "source": "https://github.com/Prashant-ambati/transcriptocast",
+    "file": "transcriptocast.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/transcriptocast/#card"
+  },
+  {
+    "title": "Barrier Scope",
+    "slug": "barrier-scope",
+    "category": "Process Safety Engineering",
+    "description": "How much risk does a shared failure hide when a tank’s automatic trip and operator alarm rely on the same utility?",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/barrier-scope/",
+    "app": "https://prashant-ambati.github.io/barrier-scope/",
+    "source": "https://github.com/Prashant-ambati/barrier-scope",
+    "file": "barrier-scope.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/barrier-scope/#card"
+  },
+  {
+    "title": "Signal Shift",
+    "slug": "signal-shift",
+    "category": "Human Factors Engineering",
+    "description": "Does highlighting a target pattern improve response time without increasing errors? Run a paired experiment in your browser.",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/signal-shift/",
+    "app": "https://prashant-ambati.github.io/signal-shift/",
+    "source": "https://github.com/Prashant-ambati/signal-shift",
+    "file": "signal-shift.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/signal-shift/#card"
+  },
+  {
+    "title": "Mine Change",
+    "slug": "mine-change",
+    "category": "Safety and Risk Analytics",
+    "description": "When did the frequency of major coal-mine explosions change, and did that knowledge improve prediction?",
+    "showcase": "https://prashant-ambati.github.io/Prashant-ambati/showcases/mine-change/",
+    "app": "https://prashant-ambati.github.io/mine-change/",
+    "source": "https://github.com/Prashant-ambati/mine-change",
+    "file": "mine-change.html",
+    "embed": "https://prashant-ambati.github.io/Prashant-ambati/showcases/mine-change/#card"
+  }
+]
